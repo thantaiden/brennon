@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Crypto Futures AI Analyst",
+  "description": "An AI-powered application that provides real-time analysis and trading recommendations for cryptocurrency futures on Binance. It suggests buy/sell signals, leverage, and exit strategies for various timeframes.",
+  "requestFramePermissions": []
+}
